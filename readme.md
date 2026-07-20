@@ -1,4 +1,4 @@
-# Final Laboratorio 3 | UTN-TUP | Muñoz Nicosia
+# Muñoz Nicosia
 
 # Banco
 Servicio RESTfull desarrollado en Java utilizando Spring Boot.
